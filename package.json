@@ -1,0 +1,23 @@
+{
+  "name": "hotel-task",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test \"test/*.test.js\"",
+    "local": "node scripts/local.mjs"
+  },
+  "dependencies": {
+    "@netlify/blobs": "11.1.12",
+    "@netlify/database": "0.5.0"
+  },
+  "devDependencies": {
+    "embedded-postgres": "^19.0.0-beta.20",
+    "esbuild": "^0.25.0",
+    "pg": "^8.23.1"
+  }
+}
